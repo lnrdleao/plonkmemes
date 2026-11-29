@@ -51,6 +51,7 @@ export default function HomePage() {
   const [recentIds, setRecentIds] = useState<string[]>([]);
   const [masterVolume, setMasterVolume] = useState<number>(1);
   const [activePlayingIds, setActivePlayingIds] = useState<string[]>([]);
+  const [activeAudioCount, setActiveAudioCount] = useState<number>(0);
   const [user, setUser] = useState<any>(null);
   const [totalPlatformPlays, setTotalPlatformPlays] = useState<number>(0);
   const [deckSound, setDeckSound] = useState<SoundItem | null>(null);
@@ -65,8 +66,21 @@ export default function HomePage() {
   const [isUploadOpen, setIsUploadOpen] = useState(false);
   const [visibleCount, setVisibleCount] = useState(40);
 
-  // Audio references
-  const activeAudiosRef = useRef<Map<string, HTMLAudioElement>>(new Map());
+  // Audio references (supports multiple overlapping instances per sound in DJ Chaos Mode)
+  const activeAudiosRef = useRef<Map<string, Set<HTMLAudioElement>>>(new Map());
+
+  const syncActiveCounts = useCallback(() => {
+    let count = 0;
+    const ids: string[] = [];
+    activeAudiosRef.current.forEach((set, id) => {
+      if (set.size > 0) {
+        ids.push(id);
+        count += set.size;
+      }
+    });
+    setActivePlayingIds(ids);
+    setActiveAudioCount(count);
+  }, []);
 
   const showToast = useCallback((message: string) => {
     setToastMessage(message);
@@ -125,6 +139,10 @@ export default function HomePage() {
       const savedView = localStorage.getItem('memesounds_view');
       if (savedView === 'waveform' || savedView === 'cassette' || savedView === 'pocket') {
         setViewMode(savedView);
+      }
+      const savedChaos = localStorage.getItem('memesounds_chaos');
+      if (savedChaos === 'true') {
+        setChaosMode(true);
       }
 
       // Suporte a deep-links de SEO (sitemap) e compartilhamento (?sound=, ?cat=, ?q=, #id)
@@ -232,8 +250,10 @@ export default function HomePage() {
   const handleVolumeChange = (newVol: number) => {
     const clamped = Math.min(Math.max(newVol, 0), 1);
     setMasterVolume(clamped);
-    activeAudiosRef.current.forEach((audio) => {
-      audio.volume = clamped;
+    activeAudiosRef.current.forEach((audioSet) => {
+      audioSet.forEach((audio) => {
+        audio.volume = clamped;
+      });
     });
     try {
       localStorage.setItem('memesounds_volume', String(clamped));
@@ -263,35 +283,46 @@ export default function HomePage() {
   }, [sounds, deckSound]);
 
   const playSound = (sound: SoundItem) => {
-    // 1. Se o som já estiver tocando, interrompe imediatamente
-    const existing = activeAudiosRef.current.get(sound.id);
-    if (existing) {
-      existing.pause();
-      existing.currentTime = 0;
-      activeAudiosRef.current.delete(sound.id);
-      setActivePlayingIds((prev) => prev.filter((id) => id !== sound.id));
-      if (deckSound?.id === sound.id) {
-        setActiveMasterAudio(null);
-      }
-      return;
-    }
-
-    // 2. Se não estiver no Modo Caos, interrompe outros sons ativos
+    // 1. No Modo Solo: se o mesmo som já estiver tocando, interrompe (toggle)
     if (!chaosMode) {
-      activeAudiosRef.current.forEach((audio) => {
-        audio.pause();
-        audio.currentTime = 0;
+      const existingSet = activeAudiosRef.current.get(sound.id);
+      if (existingSet && existingSet.size > 0) {
+        existingSet.forEach((a) => {
+          a.pause();
+          a.currentTime = 0;
+        });
+        activeAudiosRef.current.delete(sound.id);
+        syncActiveCounts();
+        if (deckSound?.id === sound.id) {
+          setActiveMasterAudio(null);
+        }
+        return;
+      }
+
+      // Interrompe quaisquer outros sons ativos no Modo Solo
+      activeAudiosRef.current.forEach((audioSet) => {
+        audioSet.forEach((audio) => {
+          audio.pause();
+          audio.currentTime = 0;
+        });
       });
       activeAudiosRef.current.clear();
-      setActivePlayingIds([]);
       setActiveMasterAudio(null);
     }
 
-    // 3. Cria e reproduz o áudio IMEDIATAMENTE (no contexto de clique do usuário)
+    // 2. Cria e reproduz uma nova instância de áudio IMEDIATAMENTE
+    // No Modo Caos (DJ), múltiplas instâncias (inclusive do mesmo som!) sobrepõem livremente
     const audio = new Audio(sound.audioUrl);
     audio.volume = masterVolume;
-    activeAudiosRef.current.set(sound.id, audio);
-    setActivePlayingIds((prev) => (chaosMode ? [...prev, sound.id] : [sound.id]));
+
+    let soundSet = activeAudiosRef.current.get(sound.id);
+    if (!soundSet) {
+      soundSet = new Set<HTMLAudioElement>();
+      activeAudiosRef.current.set(sound.id, soundSet);
+    }
+    soundSet.add(audio);
+
+    syncActiveCounts();
     setDeckSound(sound);
     setActiveMasterAudio(audio);
 
@@ -323,17 +354,24 @@ export default function HomePage() {
       } catch {}
     }
 
+    const cleanupInstance = () => {
+      const currentSet = activeAudiosRef.current.get(sound.id);
+      if (currentSet) {
+        currentSet.delete(audio);
+        if (currentSet.size === 0) {
+          activeAudiosRef.current.delete(sound.id);
+        }
+      }
+      syncActiveCounts();
+      setActiveMasterAudio((prev) => (prev === audio ? null : prev));
+    };
+
     audio.play().catch((err) => {
       console.error('Falha ao reproduzir áudio:', err);
-      activeAudiosRef.current.delete(sound.id);
-      setActivePlayingIds((prev) => prev.filter((id) => id !== sound.id));
-      setActiveMasterAudio((prev) => (prev === audio ? null : prev));
+      cleanupInstance();
     });
 
-    audio.onended = () => {
-      activeAudiosRef.current.delete(sound.id);
-      setActivePlayingIds((prev) => prev.filter((id) => id !== sound.id));
-    };
+    audio.onended = cleanupInstance;
   };
 
   const handleShuffleTape = () => {
@@ -345,12 +383,15 @@ export default function HomePage() {
   };
 
   const stopAllSounds = () => {
-    activeAudiosRef.current.forEach((audio) => {
-      audio.pause();
-      audio.currentTime = 0;
+    activeAudiosRef.current.forEach((audioSet) => {
+      audioSet.forEach((audio) => {
+        audio.pause();
+        audio.currentTime = 0;
+      });
     });
     activeAudiosRef.current.clear();
     setActivePlayingIds([]);
+    setActiveAudioCount(0);
     setActiveMasterAudio(null);
   };
 
@@ -364,12 +405,15 @@ export default function HomePage() {
   };
 
   const handleDeleteCustomSound = (soundId: string) => {
-    // Interrompe áudio caso esteja em reprodução
-    const active = activeAudiosRef.current.get(soundId);
-    if (active) {
-      active.pause();
+    // Interrompe todas as instâncias caso esteja em reprodução
+    const activeSet = activeAudiosRef.current.get(soundId);
+    if (activeSet) {
+      activeSet.forEach((a) => {
+        a.pause();
+        a.currentTime = 0;
+      });
       activeAudiosRef.current.delete(soundId);
-      setActivePlayingIds((prev) => prev.filter((id) => id !== soundId));
+      syncActiveCounts();
     }
 
     setSounds((prev) => prev.filter((s) => s.id !== soundId));
@@ -753,27 +797,40 @@ export default function HomePage() {
 
               {/* Chaos Mode Toggle */}
               <button
-                onClick={() => setChaosMode(!chaosMode)}
+                onClick={() => {
+                  setChaosMode((prev) => {
+                    const next = !prev;
+                    try {
+                      localStorage.setItem('memesounds_chaos', String(next));
+                    } catch {}
+                    showToast(
+                      next
+                        ? '⚡ Modo Caos (DJ) ATIVO — clique rápido para sobrepor sons!'
+                        : 'Modo Solo ativado (1 som por vez)'
+                    );
+                    return next;
+                  });
+                }}
                 className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition-all cursor-pointer ${
                   chaosMode
-                    ? 'bg-amber-500/10 border-amber-500/30 text-amber-400 shadow-sm'
+                    ? 'bg-amber-500/15 border-amber-500/40 text-amber-300 shadow-sm shadow-amber-500/15'
                     : 'bg-zinc-900 border-zinc-800 text-zinc-400 hover:text-zinc-200'
                 }`}
-                title={chaosMode ? 'Modo Caos ativo: múltiplos sons tocam juntos' : 'Modo Solo: toca um som de cada vez'}
+                title={chaosMode ? 'Modo Caos (DJ) ativo: clique rápido para empilhar e sobrepor sons' : 'Modo Solo: toca um som de cada vez'}
               >
                 <Zap className={`w-3.5 h-3.5 ${chaosMode ? 'text-amber-400 fill-amber-400' : ''}`} />
                 <span>{chaosMode ? 'Caos (DJ)' : 'Solo'}</span>
               </button>
 
               {/* Stop All Button (Panic Stop) */}
-              {activePlayingIds.length > 0 && (
+              {activeAudioCount > 0 && (
                 <button
                   onClick={stopAllSounds}
                   className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-red-500/15 border border-red-500/40 text-red-400 hover:bg-red-500/25 transition-all cursor-pointer"
                   title="Parar todos os sons (tecla ESC)"
                 >
                   <VolumeX className="w-3.5 h-3.5" />
-                  <span>Parar ({activePlayingIds.length})</span>
+                  <span>Parar ({activeAudioCount})</span>
                   <kbd className="hidden sm:inline text-[9px] font-mono px-1 rounded bg-red-950/80 text-red-300">ESC</kbd>
                 </button>
               )}
