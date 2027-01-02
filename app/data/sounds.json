@@ -43,6 +43,53 @@
     }
   },
   {
+    "id": "nem-e-ano-novo-ainda-73356",
+    "title": "NEM É ANO NOVO AINDA",
+    "name": "NEM É ANO NOVO AINDA",
+    "slug": "nem-e-ano-novo-ainda-73356",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/nem-e-ano-novo-ainda-73356.mp3",
+    "category": "memes",
+    "color": "#6366F1",
+    "plays": 0,
+    "duration": 8.96,
+    "tags": [
+      "nem",
+      "ano",
+      "novo",
+      "ainda"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -13.72,
+      "true_peak_dbtp": -3.86,
+      "loudness_range_lra": 7.3
+    }
+  },
+  {
+    "id": "jogo-do-botao",
+    "title": "Jogo do botão",
+    "slug": "jogo-do-botao",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/jogo-do-botao.mp3",
+    "category": "memes",
+    "color": "#14B8A6",
+    "plays": 0,
+    "duration": 4.26,
+    "tags": [
+      "jogo",
+      "botão"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.47,
+      "true_peak_dbtp": -7.46,
+      "loudness_range_lra": 1.1
+    }
+  },
+  {
     "id": "sharex-el-gato-9693",
     "title": "ShareX el gato",
     "name": "ShareX el gato",
@@ -87,28 +134,6 @@
       "integrated_lufs": -16.09,
       "true_peak_dbtp": -4.46,
       "loudness_range_lra": 1.2
-    }
-  },
-  {
-    "id": "jogo-do-botao",
-    "title": "Jogo do botão",
-    "slug": "jogo-do-botao",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/jogo-do-botao.mp3",
-    "category": "memes",
-    "color": "#14B8A6",
-    "plays": 0,
-    "duration": 4.26,
-    "tags": [
-      "jogo",
-      "botão"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -16.47,
-      "true_peak_dbtp": -7.46,
-      "loudness_range_lra": 1.1
     }
   },
   {
@@ -204,28 +229,6 @@
     }
   },
   {
-    "id": "maldito-traidor-17987",
-    "title": "Maldito Traidor",
-    "slug": "maldito-traidor-17987",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/maldito-traidor-17987.mp3",
-    "category": "memes",
-    "color": "#10B981",
-    "plays": 0,
-    "duration": 18.57,
-    "tags": [
-      "maldito",
-      "traidor"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -15.75,
-      "true_peak_dbtp": -3.38,
-      "loudness_range_lra": 1.3
-    }
-  },
-  {
     "id": "o-mente-lisa-2280",
     "title": "O Mente Lisa",
     "name": "O Mente Lisa",
@@ -273,27 +276,48 @@
     }
   },
   {
-    "id": "lula-vida-dura-99899",
-    "title": "Lula vida dura",
-    "name": "Lula vida dura",
-    "slug": "lula-vida-dura-99899",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/lula-vida-dura-99899.mp3",
+    "id": "maldito-traidor-17987",
+    "title": "Maldito Traidor",
+    "slug": "maldito-traidor-17987",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/maldito-traidor-17987.mp3",
     "category": "memes",
-    "color": "#E11D48",
+    "color": "#10B981",
     "plays": 0,
-    "duration": 15.07,
+    "duration": 18.57,
     "tags": [
-      "lula",
-      "vida",
-      "dura"
+      "maldito",
+      "traidor"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -16.19,
-      "true_peak_dbtp": -6.7,
-      "loudness_range_lra": 1.7
+      "integrated_lufs": -15.75,
+      "true_peak_dbtp": -3.38,
+      "loudness_range_lra": 1.3
+    }
+  },
+  {
+    "id": "gemi-zap-2-10610",
+    "title": "Gemi zap 2",
+    "name": "Gemi zap 2",
+    "slug": "gemi-zap-2-10610",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/gemi-zap-2-10610.mp3",
+    "category": "memes",
+    "color": "#10B981",
+    "plays": 0,
+    "duration": 7.16,
+    "tags": [
+      "gemi",
+      "zap"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.07,
+      "true_peak_dbtp": -10.7,
+      "loudness_range_lra": 1.3
     }
   },
   {
@@ -322,6 +346,55 @@
     }
   },
   {
+    "id": "lula-vida-dura-99899",
+    "title": "Lula vida dura",
+    "name": "Lula vida dura",
+    "slug": "lula-vida-dura-99899",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/lula-vida-dura-99899.mp3",
+    "category": "memes",
+    "color": "#E11D48",
+    "plays": 0,
+    "duration": 15.07,
+    "tags": [
+      "lula",
+      "vida",
+      "dura"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.19,
+      "true_peak_dbtp": -6.7,
+      "loudness_range_lra": 1.7
+    }
+  },
+  {
+    "id": "antes-que-eu-fique-bebado-3446",
+    "title": "Antes que eu fique bêbado",
+    "name": "Antes que eu fique bêbado",
+    "slug": "antes-que-eu-fique-bebado-3446",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/antes-que-eu-fique-bebado-3446.mp3",
+    "category": "memes",
+    "color": "#EF4444",
+    "plays": 0,
+    "duration": 17.19,
+    "tags": [
+      "antes",
+      "que",
+      "fique",
+      "bêbado"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -15.36,
+      "true_peak_dbtp": -3.8,
+      "loudness_range_lra": 1.2
+    }
+  },
+  {
     "id": "voce-nao-tem-aura-559",
     "title": "voce nao tem aura",
     "slug": "voce-nao-tem-aura-559",
@@ -343,6 +416,51 @@
       "integrated_lufs": -15.8,
       "true_peak_dbtp": -4.99,
       "loudness_range_lra": 0.8
+    }
+  },
+  {
+    "id": "aaaaaaaaaaaaaaaaaaaa-e-lutador-57357",
+    "title": "AAAAAAAAAAAAAAAAAAAA é lutador",
+    "slug": "aaaaaaaaaaaaaaaaaaaa-e-lutador-57357",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/aaaaaaaaaaaaaaaaaaaa-e-lutador-57357.mp3",
+    "category": "memes",
+    "color": "#D946EF",
+    "plays": 0,
+    "duration": 6.48,
+    "tags": [
+      "aaaaaaaaaaaaaaaaaaaa",
+      "lutador"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.47,
+      "true_peak_dbtp": -15.16,
+      "loudness_range_lra": 1.2
+    }
+  },
+  {
+    "id": "rojao-super-estourado-44057",
+    "title": "ROJÃO SUPER ESTOURADO!!!",
+    "slug": "rojao-super-estourado-44057",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/rojao-super-estourado-44057.mp3",
+    "category": "efeitos",
+    "color": "#64748B",
+    "plays": 0,
+    "duration": 5.28,
+    "tags": [
+      "rojão",
+      "super",
+      "estourado"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.62,
+      "true_peak_dbtp": -13.6,
+      "loudness_range_lra": 1.4
     }
   },
   {
@@ -393,51 +511,6 @@
     }
   },
   {
-    "id": "gemi-zap-2-10610",
-    "title": "Gemi zap 2",
-    "name": "Gemi zap 2",
-    "slug": "gemi-zap-2-10610",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/gemi-zap-2-10610.mp3",
-    "category": "memes",
-    "color": "#10B981",
-    "plays": 0,
-    "duration": 7.16,
-    "tags": [
-      "gemi",
-      "zap"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -16.07,
-      "true_peak_dbtp": -10.7,
-      "loudness_range_lra": 1.3
-    }
-  },
-  {
-    "id": "aaaaaaaaaaaaaaaaaaaa-e-lutador-57357",
-    "title": "AAAAAAAAAAAAAAAAAAAA é lutador",
-    "slug": "aaaaaaaaaaaaaaaaaaaa-e-lutador-57357",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/aaaaaaaaaaaaaaaaaaaa-e-lutador-57357.mp3",
-    "category": "memes",
-    "color": "#D946EF",
-    "plays": 0,
-    "duration": 6.48,
-    "tags": [
-      "aaaaaaaaaaaaaaaaaaaa",
-      "lutador"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -16.47,
-      "true_peak_dbtp": -15.16,
-      "loudness_range_lra": 1.2
-    }
-  },
-  {
     "id": "bom-dia-a-todos-e-todes-meme-63851",
     "title": "Bom dia a todos e todes *Meme*",
     "slug": "bom-dia-a-todos-e-todes-meme-63851",
@@ -463,6 +536,51 @@
     }
   },
   {
+    "id": "dexter-meme-26140",
+    "title": "Dexter meme",
+    "slug": "dexter-meme-26140",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/dexter-meme-26140.mp3",
+    "category": "tv-filmes",
+    "color": "#8B5CF6",
+    "plays": 0,
+    "duration": 10.74,
+    "tags": [
+      "dexter",
+      "meme"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.08,
+      "true_peak_dbtp": -3.44,
+      "loudness_range_lra": 2.3
+    }
+  },
+  {
+    "id": "sharex-estourado-43767",
+    "title": "Sharex Estourado",
+    "name": "Sharex Estourado",
+    "slug": "sharex-estourado-43767",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/sharex-estourado-43767.mp3",
+    "category": "efeitos",
+    "color": "#10B981",
+    "plays": 0,
+    "duration": 21.24,
+    "tags": [
+      "sharex",
+      "estourado"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -15.85,
+      "true_peak_dbtp": -6.25,
+      "loudness_range_lra": 2.7
+    }
+  },
+  {
     "id": "nuagghhhh-scream-41566",
     "title": "nuagghhhh scream",
     "name": "nuagghhhh scream",
@@ -483,28 +601,6 @@
       "integrated_lufs": -16.25,
       "true_peak_dbtp": -9.79,
       "loudness_range_lra": 0.0
-    }
-  },
-  {
-    "id": "dexter-meme-26140",
-    "title": "Dexter meme",
-    "slug": "dexter-meme-26140",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/dexter-meme-26140.mp3",
-    "category": "tv-filmes",
-    "color": "#8B5CF6",
-    "plays": 0,
-    "duration": 10.74,
-    "tags": [
-      "dexter",
-      "meme"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -16.08,
-      "true_peak_dbtp": -3.44,
-      "loudness_range_lra": 2.3
     }
   },
   {
@@ -532,72 +628,50 @@
     }
   },
   {
-    "id": "eita-calor-quente-da-quentura-",
-    "title": "Eita calor quente da quentura",
-    "slug": "eita-calor-quente-da-quentura-",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/eita-calor-quente-da-quentura-.mp3",
-    "category": "bordoes",
-    "color": "#06B6D4",
-    "plays": 0,
-    "duration": 25.5,
-    "tags": [
-      "eita",
-      "calor",
-      "quente",
-      "quentura"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -16.12,
-      "true_peak_dbtp": -1.5,
-      "loudness_range_lra": 1.6
-    }
-  },
-  {
-    "id": "sharex-estourado-43767",
-    "title": "Sharex Estourado",
-    "name": "Sharex Estourado",
-    "slug": "sharex-estourado-43767",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/sharex-estourado-43767.mp3",
-    "category": "efeitos",
-    "color": "#10B981",
-    "plays": 0,
-    "duration": 21.24,
-    "tags": [
-      "sharex",
-      "estourado"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -15.85,
-      "true_peak_dbtp": -6.25,
-      "loudness_range_lra": 2.7
-    }
-  },
-  {
-    "id": "ai-pai-para",
-    "title": "Ai pai para",
-    "slug": "ai-pai-para",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/ai-pai-para.mp3",
+    "id": "apple-pay-45496",
+    "title": "Apple Pay",
+    "slug": "apple-pay-45496",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/apple-pay-45496.mp3",
     "category": "memes",
-    "color": "#8B5CF6",
+    "color": "#EF4444",
     "plays": 0,
-    "duration": 3.47,
+    "duration": 1.44,
     "tags": [
-      "pai",
-      "para"
+      "apple",
+      "pay"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -15.82,
-      "true_peak_dbtp": -3.31,
+      "integrated_lufs": -16.01,
+      "true_peak_dbtp": -1.52,
       "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "feliz-natal-e-ano-novo",
+    "title": "feliz natal e? ANO NOVO",
+    "name": "feliz natal e? ANO NOVO",
+    "slug": "feliz-natal-e-ano-novo",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/feliz-natal-e-ano-novo.mp3",
+    "category": "memes",
+    "color": "#EAB308",
+    "plays": 0,
+    "duration": 11.39,
+    "tags": [
+      "feliz",
+      "natal",
+      "ano",
+      "novo"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -15.71,
+      "true_peak_dbtp": -4.64,
+      "loudness_range_lra": 0.7
     }
   },
   {
@@ -623,121 +697,49 @@
     }
   },
   {
-    "id": "apple-pay-45496",
-    "title": "Apple Pay",
-    "slug": "apple-pay-45496",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/apple-pay-45496.mp3",
+    "id": "ai-pai-para",
+    "title": "Ai pai para",
+    "slug": "ai-pai-para",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/ai-pai-para.mp3",
     "category": "memes",
-    "color": "#EF4444",
+    "color": "#8B5CF6",
     "plays": 0,
-    "duration": 1.44,
+    "duration": 3.47,
     "tags": [
-      "apple",
-      "pay"
+      "pai",
+      "para"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -16.01,
-      "true_peak_dbtp": -1.52,
+      "integrated_lufs": -15.82,
+      "true_peak_dbtp": -3.31,
       "loudness_range_lra": 0.0
     }
   },
   {
-    "id": "nem-e-ano-novo-ainda-73356",
-    "title": "NEM É ANO NOVO AINDA",
-    "name": "NEM É ANO NOVO AINDA",
-    "slug": "nem-e-ano-novo-ainda-73356",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/nem-e-ano-novo-ainda-73356.mp3",
-    "category": "memes",
-    "color": "#6366F1",
+    "id": "eita-calor-quente-da-quentura-",
+    "title": "Eita calor quente da quentura",
+    "slug": "eita-calor-quente-da-quentura-",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/eita-calor-quente-da-quentura-.mp3",
+    "category": "bordoes",
+    "color": "#06B6D4",
     "plays": 0,
-    "duration": 8.96,
+    "duration": 25.5,
     "tags": [
-      "nem",
-      "ano",
-      "novo",
-      "ainda"
+      "eita",
+      "calor",
+      "quente",
+      "quentura"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -13.72,
-      "true_peak_dbtp": -3.86,
-      "loudness_range_lra": 7.3
-    }
-  },
-  {
-    "id": "jingo-beu-estourado-11503",
-    "title": "JINGO BEU(ESTOURADO)",
-    "slug": "jingo-beu-estourado-11503",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/jingo-beu-estourado-11503.mp3",
-    "category": "efeitos",
-    "color": "#EAB308",
-    "plays": 0,
-    "duration": 18.05,
-    "tags": [
-      "jingo",
-      "beu",
-      "estourado"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -16.18,
-      "true_peak_dbtp": -12.16,
-      "loudness_range_lra": 1.1
-    }
-  },
-  {
-    "id": "ogro-nao-ciclope-meme-86080",
-    "title": "Ogro Não Ciclope Meme",
-    "name": "Ogro Não Ciclope Meme",
-    "slug": "ogro-nao-ciclope-meme-86080",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/ogro-nao-ciclope-meme-86080.mp3",
-    "category": "memes",
-    "color": "#F59E0B",
-    "plays": 0,
-    "duration": 24.4,
-    "tags": [
-      "ogro",
-      "não",
-      "ciclope",
-      "meme"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -16.37,
-      "true_peak_dbtp": -4.12,
-      "loudness_range_lra": 4.4
-    }
-  },
-  {
-    "id": "cebolinha-xingando-42645",
-    "title": "cebolinha xingando",
-    "name": "cebolinha xingando",
-    "slug": "cebolinha-xingando-42645",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/cebolinha-xingando-42645.mp3",
-    "category": "memes",
-    "color": "#EAB308",
-    "plays": 0,
-    "duration": 27.4,
-    "tags": [
-      "cebolinha",
-      "xingando"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -15.47,
+      "integrated_lufs": -16.12,
       "true_peak_dbtp": -1.5,
-      "loudness_range_lra": 2.0
+      "loudness_range_lra": 1.6
     }
   },
   {
@@ -765,24 +767,26 @@
     }
   },
   {
-    "id": "fahhhhhhhhhhhhhh-3525",
-    "title": "FAHHHHHHHHHHHHHH",
-    "slug": "fahhhhhhhhhhhhhh-3525",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/fahhhhhhhhhhhhhh-3525.mp3",
-    "category": "memes",
-    "color": "#84CC16",
+    "id": "jingo-beu-estourado-11503",
+    "title": "JINGO BEU(ESTOURADO)",
+    "slug": "jingo-beu-estourado-11503",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/jingo-beu-estourado-11503.mp3",
+    "category": "efeitos",
+    "color": "#EAB308",
     "plays": 0,
-    "duration": 1.96,
+    "duration": 18.05,
     "tags": [
-      "fahhhhhhhhhhhhhh"
+      "jingo",
+      "beu",
+      "estourado"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -16.01,
-      "true_peak_dbtp": -11.82,
-      "loudness_range_lra": 0.0
+      "integrated_lufs": -16.18,
+      "true_peak_dbtp": -12.16,
+      "loudness_range_lra": 1.1
     }
   },
   {
@@ -809,97 +813,47 @@
     }
   },
   {
-    "id": "antes-que-eu-fique-bebado-3446",
-    "title": "Antes que eu fique bêbado",
-    "name": "Antes que eu fique bêbado",
-    "slug": "antes-que-eu-fique-bebado-3446",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/antes-que-eu-fique-bebado-3446.mp3",
+    "id": "fahhhhhhhhhhhhhh-3525",
+    "title": "FAHHHHHHHHHHHHHH",
+    "slug": "fahhhhhhhhhhhhhh-3525",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/fahhhhhhhhhhhhhh-3525.mp3",
     "category": "memes",
-    "color": "#EF4444",
-    "plays": 0,
-    "duration": 17.19,
-    "tags": [
-      "antes",
-      "que",
-      "fique",
-      "bêbado"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -15.36,
-      "true_peak_dbtp": -3.8,
-      "loudness_range_lra": 1.2
-    }
-  },
-  {
-    "id": "fogos-ano-novo-65253",
-    "title": "Fogos ano novo",
-    "slug": "fogos-ano-novo-65253",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/fogos-ano-novo-65253.mp3",
-    "category": "memes",
-    "color": "#F97316",
-    "plays": 0,
-    "duration": 3.45,
-    "tags": [
-      "fogos",
-      "ano",
-      "novo"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -14.47,
-      "true_peak_dbtp": -4.4,
-      "loudness_range_lra": 0.0
-    }
-  },
-  {
-    "id": "foguete-12x1-11027",
-    "title": "foguete 12x1",
-    "slug": "foguete-12x1-11027",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/foguete-12x1-11027.mp3",
-    "category": "memes",
-    "color": "#10B981",
-    "plays": 0,
-    "duration": 3.66,
-    "tags": [
-      "foguete",
-      "12x1"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -14.45,
-      "true_peak_dbtp": -3.21,
-      "loudness_range_lra": 0.0
-    }
-  },
-  {
-    "id": "dingle-bell-mc-teteu-estourado-79207",
-    "title": "Dingle Bell MC teteu estourado",
-    "slug": "dingle-bell-mc-teteu-estourado-79207",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/dingle-bell-mc-teteu-estourado-79207.mp3",
-    "category": "efeitos",
     "color": "#84CC16",
     "plays": 0,
-    "duration": 19.1,
+    "duration": 1.96,
     "tags": [
-      "dingle",
-      "bell",
-      "teteu",
-      "estourado"
+      "fahhhhhhhhhhhhhh"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -16.37,
-      "true_peak_dbtp": -10.65,
-      "loudness_range_lra": 2.1
+      "integrated_lufs": -16.01,
+      "true_peak_dbtp": -11.82,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "cebolinha-xingando-42645",
+    "title": "cebolinha xingando",
+    "name": "cebolinha xingando",
+    "slug": "cebolinha-xingando-42645",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/cebolinha-xingando-42645.mp3",
+    "category": "memes",
+    "color": "#EAB308",
+    "plays": 0,
+    "duration": 27.4,
+    "tags": [
+      "cebolinha",
+      "xingando"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -15.47,
+      "true_peak_dbtp": -1.5,
+      "loudness_range_lra": 2.0
     }
   },
   {
@@ -928,47 +882,51 @@
     }
   },
   {
-    "id": "ze-da-manga-97909",
-    "title": "Zé da Manga",
-    "slug": "ze-da-manga-97909",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/ze-da-manga-97909.mp3",
+    "id": "fogos-ano-novo-65253",
+    "title": "Fogos ano novo",
+    "slug": "fogos-ano-novo-65253",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/fogos-ano-novo-65253.mp3",
     "category": "memes",
-    "color": "#14B8A6",
+    "color": "#F97316",
     "plays": 0,
-    "duration": 4.08,
+    "duration": 3.45,
     "tags": [
-      "manga"
+      "fogos",
+      "ano",
+      "novo"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -15.97,
-      "true_peak_dbtp": -6.55,
-      "loudness_range_lra": 0.9
+      "integrated_lufs": -14.47,
+      "true_peak_dbtp": -4.4,
+      "loudness_range_lra": 0.0
     }
   },
   {
-    "id": "vine-boom-sound-70972",
-    "title": "VINE BOOM SOUND",
-    "slug": "vine-boom-sound-70972",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/vine-boom-sound-70972.mp3",
-    "category": "efeitos",
-    "color": "#14B8A6",
+    "id": "ogro-nao-ciclope-meme-86080",
+    "title": "Ogro Não Ciclope Meme",
+    "name": "Ogro Não Ciclope Meme",
+    "slug": "ogro-nao-ciclope-meme-86080",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/ogro-nao-ciclope-meme-86080.mp3",
+    "category": "memes",
+    "color": "#F59E0B",
     "plays": 0,
-    "duration": 1.31,
+    "duration": 24.4,
     "tags": [
-      "vine",
-      "boom",
-      "sound"
+      "ogro",
+      "não",
+      "ciclope",
+      "meme"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -16.01,
-      "true_peak_dbtp": -7.53,
-      "loudness_range_lra": 0.0
+      "integrated_lufs": -16.37,
+      "true_peak_dbtp": -4.12,
+      "loudness_range_lra": 4.4
     }
   },
   {
@@ -996,6 +954,51 @@
     }
   },
   {
+    "id": "foguete-12x1-11027",
+    "title": "foguete 12x1",
+    "slug": "foguete-12x1-11027",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/foguete-12x1-11027.mp3",
+    "category": "memes",
+    "color": "#10B981",
+    "plays": 0,
+    "duration": 3.66,
+    "tags": [
+      "foguete",
+      "12x1"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -14.45,
+      "true_peak_dbtp": -3.21,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "vine-boom-sound-70972",
+    "title": "VINE BOOM SOUND",
+    "slug": "vine-boom-sound-70972",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/vine-boom-sound-70972.mp3",
+    "category": "efeitos",
+    "color": "#14B8A6",
+    "plays": 0,
+    "duration": 1.31,
+    "tags": [
+      "vine",
+      "boom",
+      "sound"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.01,
+      "true_peak_dbtp": -7.53,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
     "id": "tu-sai-de-problema-24807",
     "title": "tu sai de problema",
     "slug": "tu-sai-de-problema-24807",
@@ -1015,6 +1018,51 @@
       "integrated_lufs": -15.94,
       "true_peak_dbtp": -3.1,
       "loudness_range_lra": 4.0
+    }
+  },
+  {
+    "id": "som-do-zap-zap-estourado-15594",
+    "title": "Som do Zap Zap estourado",
+    "slug": "som-do-zap-zap-estourado-15594",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/som-do-zap-zap-estourado-15594.mp3",
+    "category": "efeitos",
+    "color": "#EC4899",
+    "plays": 0,
+    "duration": 2.01,
+    "tags": [
+      "som",
+      "zap",
+      "zap",
+      "estourado"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.01,
+      "true_peak_dbtp": -11.85,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "ze-da-manga-97909",
+    "title": "Zé da Manga",
+    "slug": "ze-da-manga-97909",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/ze-da-manga-97909.mp3",
+    "category": "memes",
+    "color": "#14B8A6",
+    "plays": 0,
+    "duration": 4.08,
+    "tags": [
+      "manga"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -15.97,
+      "true_peak_dbtp": -6.55,
+      "loudness_range_lra": 0.9
     }
   },
   {
@@ -1064,48 +1112,27 @@
     }
   },
   {
-    "id": "som-do-zap-zap-estourado-15594",
-    "title": "Som do Zap Zap estourado",
-    "slug": "som-do-zap-zap-estourado-15594",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/som-do-zap-zap-estourado-15594.mp3",
+    "id": "dingle-bell-mc-teteu-estourado-79207",
+    "title": "Dingle Bell MC teteu estourado",
+    "slug": "dingle-bell-mc-teteu-estourado-79207",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/dingle-bell-mc-teteu-estourado-79207.mp3",
     "category": "efeitos",
-    "color": "#EC4899",
+    "color": "#84CC16",
     "plays": 0,
-    "duration": 2.01,
+    "duration": 19.1,
     "tags": [
-      "som",
-      "zap",
-      "zap",
+      "dingle",
+      "bell",
+      "teteu",
       "estourado"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -16.01,
-      "true_peak_dbtp": -11.85,
-      "loudness_range_lra": 0.0
-    }
-  },
-  {
-    "id": "fogos-45390",
-    "title": "Fogos",
-    "slug": "fogos-45390",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/fogos-45390.mp3",
-    "category": "memes",
-    "color": "#EC4899",
-    "plays": 0,
-    "duration": 15.05,
-    "tags": [
-      "fogos"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -15.94,
-      "true_peak_dbtp": -10.13,
-      "loudness_range_lra": 1.3
+      "integrated_lufs": -16.37,
+      "true_peak_dbtp": -10.65,
+      "loudness_range_lra": 2.1
     }
   },
   {
@@ -1127,6 +1154,90 @@
       "target_lufs": -16.0,
       "integrated_lufs": -16.2,
       "true_peak_dbtp": -3.94,
+      "loudness_range_lra": 1.3
+    }
+  },
+  {
+    "id": "iphone-notification-71441",
+    "title": "iPhone Notification",
+    "slug": "iphone-notification-71441",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/iphone-notification-71441.mp3",
+    "category": "memes",
+    "color": "#F97316",
+    "plays": 0,
+    "duration": 4.68,
+    "tags": [
+      "iphone",
+      "notification"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -14.45,
+      "true_peak_dbtp": -1.5,
+      "loudness_range_lra": 13.3
+    }
+  },
+  {
+    "id": "m-e-o-w-82698",
+    "title": "M e o w ~",
+    "slug": "m-e-o-w-82698",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/m-e-o-w-82698.mp3",
+    "category": "memes",
+    "color": "#06B6D4",
+    "plays": 0,
+    "duration": 1.91,
+    "tags": [],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -15.98,
+      "true_peak_dbtp": -4.5,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "anime-ahh-73606",
+    "title": "anime ahh",
+    "slug": "anime-ahh-73606",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/anime-ahh-73606.mp3",
+    "category": "memes",
+    "color": "#EAB308",
+    "plays": 0,
+    "duration": 0.86,
+    "tags": [
+      "anime",
+      "ahh"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.01,
+      "true_peak_dbtp": -5.15,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "fogos-45390",
+    "title": "Fogos",
+    "slug": "fogos-45390",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/fogos-45390.mp3",
+    "category": "memes",
+    "color": "#EC4899",
+    "plays": 0,
+    "duration": 15.05,
+    "tags": [
+      "fogos"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -15.94,
+      "true_peak_dbtp": -10.13,
       "loudness_range_lra": 1.3
     }
   },
@@ -1153,47 +1264,6 @@
     }
   },
   {
-    "id": "m-e-o-w-82698",
-    "title": "M e o w ~",
-    "slug": "m-e-o-w-82698",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/m-e-o-w-82698.mp3",
-    "category": "memes",
-    "color": "#06B6D4",
-    "plays": 0,
-    "duration": 1.91,
-    "tags": [],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -15.98,
-      "true_peak_dbtp": -4.5,
-      "loudness_range_lra": 0.0
-    }
-  },
-  {
-    "id": "iphone-notification-71441",
-    "title": "iPhone Notification",
-    "slug": "iphone-notification-71441",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/iphone-notification-71441.mp3",
-    "category": "memes",
-    "color": "#F97316",
-    "plays": 0,
-    "duration": 4.68,
-    "tags": [
-      "iphone",
-      "notification"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -14.45,
-      "true_peak_dbtp": -1.5,
-      "loudness_range_lra": 13.3
-    }
-  },
-  {
     "id": "olha-quantos-veados-28068",
     "title": "OLHA QUANTOS VEADOS",
     "slug": "olha-quantos-veados-28068",
@@ -1214,29 +1284,6 @@
       "integrated_lufs": -16.0,
       "true_peak_dbtp": -4.24,
       "loudness_range_lra": 9.9
-    }
-  },
-  {
-    "id": "trabalhar-neg0-40475",
-    "title": "Trabalhar neg0",
-    "name": "Trabalhar neg0",
-    "slug": "trabalhar-neg0-40475",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/trabalhar-neg0-40475.mp3",
-    "category": "memes",
-    "color": "#E11D48",
-    "plays": 0,
-    "duration": 12.85,
-    "tags": [
-      "trabalhar",
-      "neg0"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -16.57,
-      "true_peak_dbtp": -5.0,
-      "loudness_range_lra": 1.3
     }
   },
   {
@@ -1263,47 +1310,26 @@
     }
   },
   {
-    "id": "bom-dia-magnata-66198",
-    "title": "Bom dia magnata",
-    "slug": "bom-dia-magnata-66198",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/bom-dia-magnata-66198.mp3",
-    "category": "bordoes",
-    "color": "#10B981",
+    "id": "arrogante-neymar-13258",
+    "title": "Arrogante Neymar",
+    "name": "Arrogante Neymar",
+    "slug": "arrogante-neymar-13258",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/arrogante-neymar-13258.mp3",
+    "category": "memes",
+    "color": "#EC4899",
     "plays": 0,
-    "duration": 25.73,
+    "duration": 4.86,
     "tags": [
-      "bom",
-      "dia",
-      "magnata"
+      "arrogante",
+      "neymar"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -16.39,
-      "true_peak_dbtp": -2.94,
-      "loudness_range_lra": 1.4
-    }
-  },
-  {
-    "id": "ai-chaves-69169",
-    "title": "ai chaves",
-    "slug": "ai-chaves-69169",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/ai-chaves-69169.mp3",
-    "category": "tv-filmes",
-    "color": "#6366F1",
-    "plays": 0,
-    "duration": 5.15,
-    "tags": [
-      "chaves"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -15.62,
-      "true_peak_dbtp": -14.32,
-      "loudness_range_lra": 0.6
+      "integrated_lufs": -16.13,
+      "true_peak_dbtp": -2.06,
+      "loudness_range_lra": 0.3
     }
   },
   {
@@ -1332,70 +1358,93 @@
     }
   },
   {
-    "id": "anime-ahh-73606",
-    "title": "anime ahh",
-    "slug": "anime-ahh-73606",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/anime-ahh-73606.mp3",
-    "category": "memes",
-    "color": "#EAB308",
+    "id": "bom-dia-magnata-66198",
+    "title": "Bom dia magnata",
+    "slug": "bom-dia-magnata-66198",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/bom-dia-magnata-66198.mp3",
+    "category": "bordoes",
+    "color": "#10B981",
     "plays": 0,
-    "duration": 0.86,
+    "duration": 25.73,
     "tags": [
-      "anime",
-      "ahh"
+      "bom",
+      "dia",
+      "magnata"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -16.01,
-      "true_peak_dbtp": -5.15,
+      "integrated_lufs": -16.39,
+      "true_peak_dbtp": -2.94,
+      "loudness_range_lra": 1.4
+    }
+  },
+  {
+    "id": "fart",
+    "title": "Fart",
+    "slug": "fart",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/fart.mp3",
+    "category": "efeitos",
+    "color": "#EF4444",
+    "plays": 0,
+    "duration": 0.34,
+    "tags": [
+      "fart"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -70.0,
+      "true_peak_dbtp": -1.5,
       "loudness_range_lra": 0.0
     }
   },
   {
-    "id": "arrogante-neymar-13258",
-    "title": "Arrogante Neymar",
-    "name": "Arrogante Neymar",
-    "slug": "arrogante-neymar-13258",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/arrogante-neymar-13258.mp3",
-    "category": "memes",
-    "color": "#EC4899",
-    "plays": 0,
-    "duration": 4.86,
-    "tags": [
-      "arrogante",
-      "neymar"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -16.13,
-      "true_peak_dbtp": -2.06,
-      "loudness_range_lra": 0.3
-    }
-  },
-  {
-    "id": "briga-de-gato-25101",
-    "title": "Briga de gato",
-    "slug": "briga-de-gato-25101",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/briga-de-gato-25101.mp3",
+    "id": "trabalhar-neg0-40475",
+    "title": "Trabalhar neg0",
+    "name": "Trabalhar neg0",
+    "slug": "trabalhar-neg0-40475",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/trabalhar-neg0-40475.mp3",
     "category": "memes",
     "color": "#E11D48",
     "plays": 0,
-    "duration": 17.21,
+    "duration": 12.85,
     "tags": [
-      "briga",
-      "gato"
+      "trabalhar",
+      "neg0"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -14.34,
-      "true_peak_dbtp": -2.69,
-      "loudness_range_lra": 3.6
+      "integrated_lufs": -16.57,
+      "true_peak_dbtp": -5.0,
+      "loudness_range_lra": 1.3
+    }
+  },
+  {
+    "id": "spiderman-meme-song-37638",
+    "title": "spiderman meme song",
+    "slug": "spiderman-meme-song-37638",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/spiderman-meme-song-37638.mp3",
+    "category": "musica",
+    "color": "#EC4899",
+    "plays": 0,
+    "duration": 12.43,
+    "tags": [
+      "spiderman",
+      "meme",
+      "song"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.06,
+      "true_peak_dbtp": -4.38,
+      "loudness_range_lra": 1.7
     }
   },
   {
@@ -1423,25 +1472,69 @@
     }
   },
   {
-    "id": "gemi-remix-68677",
-    "title": "Gemi Remix",
-    "slug": "gemi-remix-68677",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/gemi-remix-68677.mp3",
-    "category": "musica",
-    "color": "#EAB308",
+    "id": "ai-chaves-69169",
+    "title": "ai chaves",
+    "slug": "ai-chaves-69169",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/ai-chaves-69169.mp3",
+    "category": "tv-filmes",
+    "color": "#6366F1",
     "plays": 0,
-    "duration": 30.12,
+    "duration": 5.15,
     "tags": [
-      "gemi",
-      "remix"
+      "chaves"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -16.06,
-      "true_peak_dbtp": -9.09,
-      "loudness_range_lra": 1.0
+      "integrated_lufs": -15.62,
+      "true_peak_dbtp": -14.32,
+      "loudness_range_lra": 0.6
+    }
+  },
+  {
+    "id": "bem-amigos-terminou-73810",
+    "title": "Bem amigos, terminou!",
+    "slug": "bem-amigos-terminou-73810",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/bem-amigos-terminou-73810.mp3",
+    "category": "memes",
+    "color": "#0EA5E9",
+    "plays": 0,
+    "duration": 9.25,
+    "tags": [
+      "bem",
+      "amigos",
+      "terminou"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -17.06,
+      "true_peak_dbtp": -6.44,
+      "loudness_range_lra": 2.8
+    }
+  },
+  {
+    "id": "briga-de-gato-25101",
+    "title": "Briga de gato",
+    "slug": "briga-de-gato-25101",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/briga-de-gato-25101.mp3",
+    "category": "memes",
+    "color": "#E11D48",
+    "plays": 0,
+    "duration": 17.21,
+    "tags": [
+      "briga",
+      "gato"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -14.34,
+      "true_peak_dbtp": -2.69,
+      "loudness_range_lra": 3.6
     }
   },
   {
@@ -1470,27 +1563,47 @@
     }
   },
   {
-    "id": "mc-teteu-dingo-bell-92655",
-    "title": "MC Teteu - Dingo Bell",
-    "name": "MC Teteu - Dingo Bell",
-    "slug": "mc-teteu-dingo-bell-92655",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/mc-teteu-dingo-bell-92655.mp3",
+    "id": "mentalista-58012",
+    "title": "Mentalista",
+    "name": "Mentalista",
+    "slug": "mentalista-58012",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/mentalista-58012.mp3",
     "category": "memes",
-    "color": "#0EA5E9",
+    "color": "#EF4444",
     "plays": 0,
-    "duration": 14.92,
+    "duration": 18.1,
     "tags": [
-      "teteu",
-      "dingo",
-      "bell"
+      "mentalista"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -17.27,
-      "true_peak_dbtp": -3.34,
-      "loudness_range_lra": 4.1
+      "integrated_lufs": -16.18,
+      "true_peak_dbtp": -1.85,
+      "loudness_range_lra": 0.9
+    }
+  },
+  {
+    "id": "gemi-remix-68677",
+    "title": "Gemi Remix",
+    "slug": "gemi-remix-68677",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/gemi-remix-68677.mp3",
+    "category": "musica",
+    "color": "#EAB308",
+    "plays": 0,
+    "duration": 30.12,
+    "tags": [
+      "gemi",
+      "remix"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.06,
+      "true_peak_dbtp": -9.09,
+      "loudness_range_lra": 1.0
     }
   },
   {
@@ -1516,28 +1629,6 @@
     }
   },
   {
-    "id": "mentalista-58012",
-    "title": "Mentalista",
-    "name": "Mentalista",
-    "slug": "mentalista-58012",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/mentalista-58012.mp3",
-    "category": "memes",
-    "color": "#EF4444",
-    "plays": 0,
-    "duration": 18.1,
-    "tags": [
-      "mentalista"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -16.18,
-      "true_peak_dbtp": -1.85,
-      "loudness_range_lra": 0.9
-    }
-  },
-  {
     "id": "romanceeeeeeeeeeeeee-29042",
     "title": "romanceeeeeeeeeeeeee",
     "slug": "romanceeeeeeeeeeeeee-29042",
@@ -1559,115 +1650,26 @@
     }
   },
   {
-    "id": "fart",
-    "title": "Fart",
-    "slug": "fart",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/fart.mp3",
-    "category": "efeitos",
-    "color": "#EF4444",
+    "id": "cat-laugh-meme-1-15761",
+    "title": "cat laugh meme 1",
+    "slug": "cat-laugh-meme-1-15761",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/cat-laugh-meme-1-15761.mp3",
+    "category": "memes",
+    "color": "#10B981",
     "plays": 0,
-    "duration": 0.34,
+    "duration": 3.66,
     "tags": [
-      "fart"
+      "cat",
+      "laugh",
+      "meme"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -70.0,
-      "true_peak_dbtp": -1.5,
+      "integrated_lufs": -15.57,
+      "true_peak_dbtp": -11.13,
       "loudness_range_lra": 0.0
-    }
-  },
-  {
-    "id": "spiderman-meme-song-37638",
-    "title": "spiderman meme song",
-    "slug": "spiderman-meme-song-37638",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/spiderman-meme-song-37638.mp3",
-    "category": "musica",
-    "color": "#EC4899",
-    "plays": 0,
-    "duration": 12.43,
-    "tags": [
-      "spiderman",
-      "meme",
-      "song"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -16.06,
-      "true_peak_dbtp": -4.38,
-      "loudness_range_lra": 1.7
-    }
-  },
-  {
-    "id": "faz-o-l-vinheta-77929",
-    "title": "Faz o L Vinheta",
-    "slug": "faz-o-l-vinheta-77929",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/faz-o-l-vinheta-77929.mp3",
-    "category": "musica",
-    "color": "#6366F1",
-    "plays": 0,
-    "duration": 4.05,
-    "tags": [
-      "faz",
-      "vinheta"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -15.04,
-      "true_peak_dbtp": -3.93,
-      "loudness_range_lra": 1.4
-    }
-  },
-  {
-    "id": "ah-lula-meu-presidente-23705",
-    "title": "Ah Lula,meu presidente....",
-    "slug": "ah-lula-meu-presidente-23705",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/ah-lula-meu-presidente-23705.mp3",
-    "category": "memes",
-    "color": "#06B6D4",
-    "plays": 0,
-    "duration": 33.91,
-    "tags": [
-      "lula",
-      "meu",
-      "presidente"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -16.19,
-      "true_peak_dbtp": -4.82,
-      "loudness_range_lra": 6.3
-    }
-  },
-  {
-    "id": "bem-amigos-terminou-73810",
-    "title": "Bem amigos, terminou!",
-    "slug": "bem-amigos-terminou-73810",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/bem-amigos-terminou-73810.mp3",
-    "category": "memes",
-    "color": "#0EA5E9",
-    "plays": 0,
-    "duration": 9.25,
-    "tags": [
-      "bem",
-      "amigos",
-      "terminou"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -17.06,
-      "true_peak_dbtp": -6.44,
-      "loudness_range_lra": 2.8
     }
   },
   {
@@ -1695,26 +1697,69 @@
     }
   },
   {
-    "id": "cat-laugh-meme-1-15761",
-    "title": "cat laugh meme 1",
-    "slug": "cat-laugh-meme-1-15761",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/cat-laugh-meme-1-15761.mp3",
-    "category": "memes",
-    "color": "#10B981",
+    "id": "faz-o-l-vinheta-77929",
+    "title": "Faz o L Vinheta",
+    "slug": "faz-o-l-vinheta-77929",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/faz-o-l-vinheta-77929.mp3",
+    "category": "musica",
+    "color": "#6366F1",
     "plays": 0,
-    "duration": 3.66,
+    "duration": 4.05,
     "tags": [
-      "cat",
-      "laugh",
-      "meme"
+      "faz",
+      "vinheta"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -15.57,
-      "true_peak_dbtp": -11.13,
+      "integrated_lufs": -15.04,
+      "true_peak_dbtp": -3.93,
+      "loudness_range_lra": 1.4
+    }
+  },
+  {
+    "id": "peidoo-89925",
+    "title": "PEIDOO",
+    "slug": "peidoo-89925",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/peidoo-89925.mp3",
+    "category": "efeitos",
+    "color": "#EC4899",
+    "plays": 0,
+    "duration": 0.37,
+    "tags": [
+      "peidoo"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -70.0,
+      "true_peak_dbtp": -1.5,
       "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "ah-lula-meu-presidente-23705",
+    "title": "Ah Lula,meu presidente....",
+    "slug": "ah-lula-meu-presidente-23705",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/ah-lula-meu-presidente-23705.mp3",
+    "category": "memes",
+    "color": "#06B6D4",
+    "plays": 0,
+    "duration": 33.91,
+    "tags": [
+      "lula",
+      "meu",
+      "presidente"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.19,
+      "true_peak_dbtp": -4.82,
+      "loudness_range_lra": 6.3
     }
   },
   {
@@ -1741,26 +1786,27 @@
     }
   },
   {
-    "id": "ta-tao-engracado-hoje-72770",
-    "title": "TA TÃO ENGRAÇADO HOJE",
-    "slug": "ta-tao-engracado-hoje-72770",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/ta-tao-engracado-hoje-72770.mp3",
+    "id": "mc-teteu-dingo-bell-92655",
+    "title": "MC Teteu - Dingo Bell",
+    "name": "MC Teteu - Dingo Bell",
+    "slug": "mc-teteu-dingo-bell-92655",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/mc-teteu-dingo-bell-92655.mp3",
     "category": "memes",
-    "color": "#F97316",
+    "color": "#0EA5E9",
     "plays": 0,
-    "duration": 9.61,
+    "duration": 14.92,
     "tags": [
-      "tão",
-      "engraçado",
-      "hoje"
+      "teteu",
+      "dingo",
+      "bell"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -16.06,
-      "true_peak_dbtp": -6.06,
-      "loudness_range_lra": 0.4
+      "integrated_lufs": -17.27,
+      "true_peak_dbtp": -3.34,
+      "loudness_range_lra": 4.1
     }
   },
   {
@@ -1787,23 +1833,48 @@
     }
   },
   {
-    "id": "peidoo-89925",
-    "title": "PEIDOO",
-    "slug": "peidoo-89925",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/peidoo-89925.mp3",
-    "category": "efeitos",
-    "color": "#EC4899",
+    "id": "michael-jackson-hee-hee-40277",
+    "title": "Michael Jackson Hee Hee",
+    "slug": "michael-jackson-hee-hee-40277",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/michael-jackson-hee-hee-40277.mp3",
+    "category": "memes",
+    "color": "#84CC16",
     "plays": 0,
-    "duration": 0.37,
+    "duration": 1.46,
     "tags": [
-      "peidoo"
+      "michael",
+      "jackson",
+      "hee",
+      "hee"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -70.0,
-      "true_peak_dbtp": -1.5,
+      "integrated_lufs": -16.0,
+      "true_peak_dbtp": -6.15,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "bark-fart-38489",
+    "title": "bark&fart",
+    "slug": "bark-fart-38489",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/bark-fart-38489.mp3",
+    "category": "efeitos",
+    "color": "#10B981",
+    "plays": 0,
+    "duration": 1.25,
+    "tags": [
+      "bark",
+      "fart"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.01,
+      "true_peak_dbtp": -7.35,
       "loudness_range_lra": 0.0
     }
   },
@@ -1832,25 +1903,26 @@
     }
   },
   {
-    "id": "indian-song-26519",
-    "title": "indian song",
-    "slug": "indian-song-26519",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/indian-song-26519.mp3",
-    "category": "musica",
-    "color": "#10B981",
+    "id": "ta-tao-engracado-hoje-72770",
+    "title": "TA TÃO ENGRAÇADO HOJE",
+    "slug": "ta-tao-engracado-hoje-72770",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/ta-tao-engracado-hoje-72770.mp3",
+    "category": "memes",
+    "color": "#F97316",
     "plays": 0,
-    "duration": 7.05,
+    "duration": 9.61,
     "tags": [
-      "indian",
-      "song"
+      "tão",
+      "engraçado",
+      "hoje"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -16.05,
-      "true_peak_dbtp": -3.08,
-      "loudness_range_lra": 1.1
+      "integrated_lufs": -16.06,
+      "true_peak_dbtp": -6.06,
+      "loudness_range_lra": 0.4
     }
   },
   {
@@ -1875,27 +1947,44 @@
     }
   },
   {
-    "id": "michael-jackson-hee-hee-40277",
-    "title": "Michael Jackson Hee Hee",
-    "slug": "michael-jackson-hee-hee-40277",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/michael-jackson-hee-hee-40277.mp3",
+    "id": "67-71609",
+    "title": "67",
+    "slug": "67-71609",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/67-71609.mp3",
     "category": "memes",
-    "color": "#84CC16",
+    "color": "#F59E0B",
     "plays": 0,
-    "duration": 1.46,
+    "duration": 1.99,
+    "tags": [],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.01,
+      "true_peak_dbtp": -9.22,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "indian-song-26519",
+    "title": "indian song",
+    "slug": "indian-song-26519",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/indian-song-26519.mp3",
+    "category": "musica",
+    "color": "#10B981",
+    "plays": 0,
+    "duration": 7.05,
     "tags": [
-      "michael",
-      "jackson",
-      "hee",
-      "hee"
+      "indian",
+      "song"
     ],
     "isTrending": true,
     "loudness": {
       "standard": "EBU R128",
       "target_lufs": -16.0,
-      "integrated_lufs": -16.0,
-      "true_peak_dbtp": -6.15,
-      "loudness_range_lra": 0.0
+      "integrated_lufs": -16.05,
+      "true_peak_dbtp": -3.08,
+      "loudness_range_lra": 1.1
     }
   },
   {
@@ -1921,6 +2010,28 @@
     }
   },
   {
+    "id": "shocked-sound-37548",
+    "title": "Shocked sound",
+    "slug": "shocked-sound-37548",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/shocked-sound-37548.mp3",
+    "category": "memes",
+    "color": "#06B6D4",
+    "plays": 0,
+    "duration": 1.46,
+    "tags": [
+      "shocked",
+      "sound"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.01,
+      "true_peak_dbtp": -6.59,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
     "id": "aiiii-aiii-aiiii-12809",
     "title": "AIIII AIII AIIII",
     "slug": "aiiii-aiii-aiiii-12809",
@@ -1941,6 +2052,598 @@
       "integrated_lufs": -17.98,
       "true_peak_dbtp": -2.63,
       "loudness_range_lra": 5.7
+    }
+  },
+  {
+    "id": "hahaha-poping-the-lops-butthead-23729",
+    "title": "hahaha poping the lops butthead",
+    "name": "hahaha poping the lops butthead",
+    "slug": "hahaha-poping-the-lops-butthead-23729",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/hahaha-poping-the-lops-butthead-23729.mp3",
+    "category": "memes",
+    "color": "#EAB308",
+    "plays": 0,
+    "duration": 7.44,
+    "tags": [
+      "hahaha",
+      "poping",
+      "the",
+      "lops",
+      "butthead"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.13,
+      "true_peak_dbtp": -4.83,
+      "loudness_range_lra": 0.5
+    }
+  },
+  {
+    "id": "te-quieruuuuu-54260",
+    "title": "te quieruuuuu",
+    "name": "te quieruuuuu",
+    "slug": "te-quieruuuuu-54260",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/te-quieruuuuu-54260.mp3",
+    "category": "memes",
+    "color": "#E11D48",
+    "plays": 0,
+    "duration": 2.17,
+    "tags": [
+      "quieruuuuu"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.0,
+      "true_peak_dbtp": -8.24,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "walter-bytebeat-35029",
+    "title": "walter bytebeat",
+    "name": "walter bytebeat",
+    "slug": "walter-bytebeat-35029",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/walter-bytebeat-35029.mp3",
+    "category": "musica",
+    "color": "#8B5CF6",
+    "plays": 0,
+    "duration": 4.88,
+    "tags": [
+      "walter",
+      "bytebeat"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -14.62,
+      "true_peak_dbtp": -1.5,
+      "loudness_range_lra": 1.6
+    }
+  },
+  {
+    "id": "im-under-your-bed-87627",
+    "title": "im under your bed",
+    "name": "im under your bed",
+    "slug": "im-under-your-bed-87627",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/im-under-your-bed-87627.mp3",
+    "category": "memes",
+    "color": "#0EA5E9",
+    "plays": 0,
+    "duration": 15.65,
+    "tags": [
+      "under",
+      "your",
+      "bed"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -15.76,
+      "true_peak_dbtp": -1.5,
+      "loudness_range_lra": 3.4
+    }
+  },
+  {
+    "id": "besito-de-cumpleanos-14804",
+    "title": "Besito de cumpleaños",
+    "name": "Besito de cumpleaños",
+    "slug": "besito-de-cumpleanos-14804",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/besito-de-cumpleanos-14804.mp3",
+    "category": "memes",
+    "color": "#F59E0B",
+    "plays": 0,
+    "duration": 10.5,
+    "tags": [
+      "besito",
+      "cumpleaños"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -15.78,
+      "true_peak_dbtp": -8.46,
+      "loudness_range_lra": 2.8
+    }
+  },
+  {
+    "id": "awita-uhum-awita-awita-tengo-mi-awita-85097",
+    "title": "awita uhum awita awita tengo mi awita",
+    "name": "awita uhum awita awita tengo mi awita",
+    "slug": "awita-uhum-awita-awita-tengo-mi-awita-85097",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/awita-uhum-awita-awita-tengo-mi-awita-85097.mp3",
+    "category": "memes",
+    "color": "#10B981",
+    "plays": 0,
+    "duration": 7.55,
+    "tags": [
+      "awita",
+      "uhum",
+      "awita",
+      "awita",
+      "tengo",
+      "awita"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -14.9,
+      "true_peak_dbtp": -4.52,
+      "loudness_range_lra": 2.5
+    }
+  },
+  {
+    "id": "ah-mi-ojo-85045",
+    "title": "ah mi ojo",
+    "name": "ah mi ojo",
+    "slug": "ah-mi-ojo-85045",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/ah-mi-ojo-85045.mp3",
+    "category": "memes",
+    "color": "#EC4899",
+    "plays": 0,
+    "duration": 10.19,
+    "tags": [
+      "ojo"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -15.16,
+      "true_peak_dbtp": -1.5,
+      "loudness_range_lra": 13.0
+    }
+  },
+  {
+    "id": "a-ver-escuchenme-81401",
+    "title": "a ver escuchenme",
+    "name": "a ver escuchenme",
+    "slug": "a-ver-escuchenme-81401",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/a-ver-escuchenme-81401.mp3",
+    "category": "memes",
+    "color": "#6366F1",
+    "plays": 0,
+    "duration": 4.31,
+    "tags": [
+      "ver",
+      "escuchenme"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -13.79,
+      "true_peak_dbtp": -7.28,
+      "loudness_range_lra": 1.0
+    }
+  },
+  {
+    "id": "he-dos-al-mismo-tiempo-10047",
+    "title": "¡he dos al mismo tiempo!.",
+    "name": "¡he dos al mismo tiempo!.",
+    "slug": "he-dos-al-mismo-tiempo-10047",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/he-dos-al-mismo-tiempo-10047.mp3",
+    "category": "memes",
+    "color": "#EF4444",
+    "plays": 0,
+    "duration": 4.99,
+    "tags": [
+      "¡he",
+      "dos",
+      "mismo",
+      "tiempo!"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.06,
+      "true_peak_dbtp": -2.45,
+      "loudness_range_lra": 2.3
+    }
+  },
+  {
+    "id": "sorcery-61910",
+    "title": "Sorcery",
+    "name": "Sorcery",
+    "slug": "sorcery-61910",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/sorcery-61910.mp3",
+    "category": "memes",
+    "color": "#14B8A6",
+    "plays": 0,
+    "duration": 1.04,
+    "tags": [
+      "sorcery"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.0,
+      "true_peak_dbtp": -8.38,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "podcast-mendoan-hei-tel-gatel-1209",
+    "title": "Podcast Mendoan - Hei Tel Gatel!",
+    "name": "Podcast Mendoan - Hei Tel Gatel!",
+    "slug": "podcast-mendoan-hei-tel-gatel-1209",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/podcast-mendoan-hei-tel-gatel-1209.mp3",
+    "category": "memes",
+    "color": "#EAB308",
+    "plays": 0,
+    "duration": 1.99,
+    "tags": [
+      "podcast",
+      "mendoan",
+      "hei",
+      "tel",
+      "gatel!"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -15.99,
+      "true_peak_dbtp": -6.18,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "possibly-poapossibly-possibly-2-66986",
+    "title": "possibly poapossibly possibly.2.",
+    "name": "possibly poapossibly possibly.2.",
+    "slug": "possibly-poapossibly-possibly-2-66986",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/possibly-poapossibly-possibly-2-66986.mp3",
+    "category": "memes",
+    "color": "#E11D48",
+    "plays": 0,
+    "duration": 1.91,
+    "tags": [
+      "possibly",
+      "poapossibly",
+      "possibly"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.0,
+      "true_peak_dbtp": -5.85,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "nfnf-14254",
+    "title": "nfnf",
+    "name": "nfnf",
+    "slug": "nfnf-14254",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/nfnf-14254.mp3",
+    "category": "memes",
+    "color": "#8B5CF6",
+    "plays": 0,
+    "duration": 25.39,
+    "tags": [
+      "nfnf"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -15.02,
+      "true_peak_dbtp": -1.5,
+      "loudness_range_lra": 3.5
+    }
+  },
+  {
+    "id": "aqui-le-traje-su-enjuague-1027",
+    "title": "Aqui le traje su enjuague",
+    "name": "Aqui le traje su enjuague",
+    "slug": "aqui-le-traje-su-enjuague-1027",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/aqui-le-traje-su-enjuague-1027.mp3",
+    "category": "memes",
+    "color": "#0EA5E9",
+    "plays": 0,
+    "duration": 6.58,
+    "tags": [
+      "aqui",
+      "traje",
+      "enjuague"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.28,
+      "true_peak_dbtp": -8.41,
+      "loudness_range_lra": 0.7
+    }
+  },
+  {
+    "id": "tiene-pinta-18132",
+    "title": "Tiene pinta",
+    "name": "Tiene pinta",
+    "slug": "tiene-pinta-18132",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/tiene-pinta-18132.mp3",
+    "category": "memes",
+    "color": "#F59E0B",
+    "plays": 0,
+    "duration": 1.36,
+    "tags": [
+      "tiene",
+      "pinta"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.0,
+      "true_peak_dbtp": -7.22,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "gotham-chess-sac-the-queen-theory-90856",
+    "title": "Gotham Chess Sac the Queen Theory",
+    "name": "Gotham Chess Sac the Queen Theory",
+    "slug": "gotham-chess-sac-the-queen-theory-90856",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/gotham-chess-sac-the-queen-theory-90856.mp3",
+    "category": "memes",
+    "color": "#10B981",
+    "plays": 0,
+    "duration": 10.16,
+    "tags": [
+      "gotham",
+      "chess",
+      "sac",
+      "the",
+      "queen",
+      "theory"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.78,
+      "true_peak_dbtp": -2.73,
+      "loudness_range_lra": 1.3
+    }
+  },
+  {
+    "id": "gogogo-cine-25278",
+    "title": "gogogo cine",
+    "name": "gogogo cine",
+    "slug": "gogogo-cine-25278",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/gogogo-cine-25278.mp3",
+    "category": "memes",
+    "color": "#EC4899",
+    "plays": 0,
+    "duration": 12.93,
+    "tags": [
+      "gogogo",
+      "cine"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -17.81,
+      "true_peak_dbtp": -1.5,
+      "loudness_range_lra": 18.3
+    }
+  },
+  {
+    "id": "hayvansin-51954",
+    "title": "Hayvansın",
+    "name": "Hayvansın",
+    "slug": "hayvansin-51954",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/hayvansin-51954.mp3",
+    "category": "memes",
+    "color": "#6366F1",
+    "plays": 0,
+    "duration": 14.63,
+    "tags": [
+      "hayvansın"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -15.04,
+      "true_peak_dbtp": -1.83,
+      "loudness_range_lra": 4.2
+    }
+  },
+  {
+    "id": "one-blooood-29328",
+    "title": "One Blooood",
+    "name": "One Blooood",
+    "slug": "one-blooood-29328",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/one-blooood-29328.mp3",
+    "category": "memes",
+    "color": "#EF4444",
+    "plays": 0,
+    "duration": 17.32,
+    "tags": [
+      "one",
+      "blooood"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -14.61,
+      "true_peak_dbtp": -1.5,
+      "loudness_range_lra": 3.9
+    }
+  },
+  {
+    "id": "dj-not-nice-ytp-sentence-mix-87557",
+    "title": "DJ NOT NICE (YTP sentence mix)",
+    "name": "DJ NOT NICE (YTP sentence mix)",
+    "slug": "dj-not-nice-ytp-sentence-mix-87557",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/dj-not-nice-ytp-sentence-mix-87557.mp3",
+    "category": "memes",
+    "color": "#14B8A6",
+    "plays": 0,
+    "duration": 2.06,
+    "tags": [
+      "not",
+      "nice",
+      "(ytp",
+      "sentence",
+      "mix)"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -15.99,
+      "true_peak_dbtp": -2.26,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "pomni-meowing-95580",
+    "title": "Pomni meowing",
+    "name": "Pomni meowing",
+    "slug": "pomni-meowing-95580",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/pomni-meowing-95580.mp3",
+    "category": "memes",
+    "color": "#EAB308",
+    "plays": 0,
+    "duration": 1.93,
+    "tags": [
+      "pomni",
+      "meowing"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.47,
+      "true_peak_dbtp": -1.5,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "pomni-vroom-27689",
+    "title": "Pomni vroom",
+    "name": "Pomni vroom",
+    "slug": "pomni-vroom-27689",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/pomni-vroom-27689.mp3",
+    "category": "memes",
+    "color": "#E11D48",
+    "plays": 0,
+    "duration": 3.89,
+    "tags": [
+      "pomni",
+      "vroom"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.53,
+      "true_peak_dbtp": -3.13,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "chinder-chander-54263",
+    "title": "Chinder Chander",
+    "name": "Chinder Chander",
+    "slug": "chinder-chander-54263",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/chinder-chander-54263.mp3",
+    "category": "memes",
+    "color": "#8B5CF6",
+    "plays": 0,
+    "duration": 1.91,
+    "tags": [
+      "chinder",
+      "chander"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.0,
+      "true_peak_dbtp": -5.91,
+      "loudness_range_lra": 0.0
+    }
+  },
+  {
+    "id": "telly-monster-scream-21331",
+    "title": "Telly Monster scream",
+    "name": "Telly Monster scream",
+    "slug": "telly-monster-scream-21331",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/telly-monster-scream-21331.mp3",
+    "category": "memes",
+    "color": "#0EA5E9",
+    "plays": 0,
+    "duration": 4.39,
+    "tags": [
+      "telly",
+      "monster",
+      "scream"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.65,
+      "true_peak_dbtp": -5.99,
+      "loudness_range_lra": 2.4
+    }
+  },
+  {
+    "id": "lvrbd-97581",
+    "title": "lvrbd",
+    "name": "lvrbd",
+    "slug": "lvrbd-97581",
+    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/lvrbd-97581.mp3",
+    "category": "memes",
+    "color": "#F59E0B",
+    "plays": 0,
+    "duration": 3.66,
+    "tags": [
+      "lvrbd"
+    ],
+    "isTrending": true,
+    "loudness": {
+      "standard": "EBU R128",
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.1,
+      "true_peak_dbtp": -2.29,
+      "loudness_range_lra": 0.0
     }
   },
   {
@@ -2492,29 +3195,6 @@
     }
   },
   {
-    "id": "rojao-super-estourado-44057",
-    "title": "ROJÃO SUPER ESTOURADO!!!",
-    "slug": "rojao-super-estourado-44057",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/rojao-super-estourado-44057.mp3",
-    "category": "efeitos",
-    "color": "#64748B",
-    "plays": 0,
-    "duration": 5.28,
-    "tags": [
-      "rojão",
-      "super",
-      "estourado"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -16.62,
-      "true_peak_dbtp": -13.6,
-      "loudness_range_lra": 1.4
-    }
-  },
-  {
     "id": "valeu-natalina-23979",
     "title": "valeu natalina",
     "name": "valeu natalina",
@@ -2556,28 +3236,6 @@
       "target_lufs": -16.0,
       "integrated_lufs": -15.98,
       "true_peak_dbtp": -12.01,
-      "loudness_range_lra": 0.0
-    }
-  },
-  {
-    "id": "bark-fart-38489",
-    "title": "bark&fart",
-    "slug": "bark-fart-38489",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/bark-fart-38489.mp3",
-    "category": "efeitos",
-    "color": "#10B981",
-    "plays": 0,
-    "duration": 1.25,
-    "tags": [
-      "bark",
-      "fart"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -16.01,
-      "true_peak_dbtp": -7.35,
       "loudness_range_lra": 0.0
     }
   },
@@ -3983,53 +4641,6 @@
       "integrated_lufs": -16.48,
       "true_peak_dbtp": -14.41,
       "loudness_range_lra": 0.6
-    }
-  },
-  {
-    "id": "shocked-sound-37548",
-    "title": "Shocked sound",
-    "slug": "shocked-sound-37548",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/shocked-sound-37548.mp3",
-    "category": "memes",
-    "color": "#06B6D4",
-    "plays": 0,
-    "duration": 1.46,
-    "tags": [
-      "shocked",
-      "sound"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -16.01,
-      "true_peak_dbtp": -6.59,
-      "loudness_range_lra": 0.0
-    }
-  },
-  {
-    "id": "feliz-natal-e-ano-novo",
-    "title": "feliz natal e? ANO NOVO",
-    "name": "feliz natal e? ANO NOVO",
-    "slug": "feliz-natal-e-ano-novo",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/feliz-natal-e-ano-novo.mp3",
-    "category": "memes",
-    "color": "#EAB308",
-    "plays": 0,
-    "duration": 11.39,
-    "tags": [
-      "feliz",
-      "natal",
-      "ano",
-      "novo"
-    ],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -15.71,
-      "true_peak_dbtp": -4.64,
-      "loudness_range_lra": 0.7
     }
   },
   {
@@ -5939,25 +6550,6 @@
       "integrated_lufs": -15.07,
       "true_peak_dbtp": -1.5,
       "loudness_range_lra": 3.0
-    }
-  },
-  {
-    "id": "67-71609",
-    "title": "67",
-    "slug": "67-71609",
-    "audioUrl": "https://bfwdlanqfokvmxhzfdie.supabase.co/storage/v1/object/public/sounds/67-71609.mp3",
-    "category": "memes",
-    "color": "#F59E0B",
-    "plays": 0,
-    "duration": 1.99,
-    "tags": [],
-    "isTrending": true,
-    "loudness": {
-      "standard": "EBU R128",
-      "target_lufs": -16.0,
-      "integrated_lufs": -16.01,
-      "true_peak_dbtp": -9.22,
-      "loudness_range_lra": 0.0
     }
   },
   {
